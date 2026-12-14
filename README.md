@@ -24,7 +24,7 @@ Mostly Python and TypeScript. FastAPI, LangGraph, PostgreSQL, Redis, AWS.
 - [Interactive PyTorch guide](https://ashwani65.github.io/interactive-pytorch-guide/): one page, from tensors to transfer learning
 - [GPT from scratch](https://github.com/ashwani65/gpt-from-scratch): attention, a BPE tokenizer and the training loop in plain PyTorch
 - [LLM from scratch](https://ashwani65.github.io/llm-from-scratch/): a study project, from first principles
-- [LangGraph multi-agent demo](https://github.com/ashwani65/langgraph-multi-agent): routing, a SQL agent and tool use
+- [LangGraph multi-agent system](https://github.com/ashwani65/langgraph-multi-agent): routing, a SQL agent and tool use
 
 M.Tech in Artificial Intelligence, IIT Jodhpur (2026), with a thesis on LLM serving efficiency.
 
