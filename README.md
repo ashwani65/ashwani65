@@ -1,46 +1,35 @@
 # Ashwani Singh
 
-👨‍💻 **Senior Software Engineer** | 🚀 **AI/ML & GenAI** | 🏗️ **System Architect**
+Senior Software Engineer at ProgCap, New Delhi. I build AI that has to be right about money, and the backend it runs on.
 
-I’m a curious and passionate engineer who loves building and scaling systems that power real-world products. Over the past few years, I’ve worked in Fintech and B2B SaaS, designing and optimizing systems that handle high traffic, real-time data processing, and complex workflows.
+**[ashwani65.github.io](https://ashwani65.github.io/)** has the full picture. Every number on it opens to show how it was measured.
 
-I specialize in backend architecture, API design, and scalable systems, primarily using Node.js, Python, Django, and FastAPI. I work extensively with AWS, Docker, PostgreSQL, and Redis, ensuring reliability and efficiency in production. Currently, I lead the backend development of a B2B SaaS platform, collaborating with product managers, engineers, and business teams to turn ideas into impactful software.
+## The short version
 
-I’m also deeply interested in AI and Generative AI and have been exploring and learning Deep Learning, LLMs, and AI-driven applications to integrate intelligent capabilities into the products. Staying updated with emerging technologies is something I truly enjoy, whether it's in AI, cloud infrastructure, or backend architecture.
+The first thing I built at ProgCap, as an intern in 2021, still runs in production. A year later the company started a B2B platform and I wrote its backend from the first line, as the only backend engineer. That API now takes more than 10 million requests a month.
 
-I love solving engineering challenges, optimizing performance, and designing scalable systems. If you’re into backend engineering, AI, or just enjoy discussing tech, let’s connect!.
+Today I lead the AI and SaaS module with a team of 3. I built our AI copilot, where every number in an answer has to trace back to a tool result. I built the risk engine that works out loan offers. And in October 2026 I started on an in-house agentic SOC: rules watch the security logs, an AI agent investigates what they flag, and a person closes every case.
 
-## 🛠️ Tech Stack
-**Backend:** Node.js, Python, Django, PostgreSQL, Redis  
-**Frontend:** React.js, JavaScript, HTML/CSS  
-**Cloud & DevOps:** AWS, Docker, Git  
-**AI/ML:** LangChain, LangGraph, PyTorch, MLOps, NLP  
+I don't trust a system until I can measure it.
 
-## 🎯 Current Focus
-- Building scalable microservices architecture
-- Implementing AI-powered workflow automation
-- Leading cross-functional development teams
-- Mentoring junior developers and code reviews
-- Reading latest AI developments while keeping fundamentals intact
+## How I build
 
-## 📊 Quick Stats
-- **600+** coding problems solved
-- **25K+** users served through SaaS platforms
-- **10M+** API hits/month handled
-- **3+** years of professional experience
+Spec first. Then a team of coding agents does much of the typing: one owner agent per repo, a reviewer pass on every change, and eval gates before anything deploys.
 
-## 🌟 What I Do
-I transform complex business problems into elegant technical solutions. From designing robust backend systems to implementing AI-driven automation, I focus on creating efficient, scalable solutions that drive business value.
+Mostly Python and TypeScript. FastAPI, LangGraph, PostgreSQL, Redis, AWS.
+
+## Public work
+
+- [AI engineering notes](https://ashwani65.github.io/ai-engineering/): a map I keep adding to
+- [Interactive PyTorch guide](https://ashwani65.github.io/interactive-pytorch-guide/): one page, from tensors to transfer learning
+- [GPT from scratch](https://github.com/ashwani65/gpt-from-scratch): attention, a BPE tokenizer and the training loop in plain PyTorch
+- [LLM from scratch](https://ashwani65.github.io/llm-from-scratch/): a study project, from first principles
+- [LangGraph multi-agent demo](https://github.com/ashwani65/langgraph-multi-agent): routing, a SQL agent and tool use
+
+M.Tech in Artificial Intelligence, IIT Jodhpur (2026), with a thesis on LLM serving efficiency.
+
+## Reach me
+
+ashwani.11803318@gmail.com · [LinkedIn](https://www.linkedin.com/in/ashwani-singh-5b1868165/) · [LeetCode](https://leetcode.com/u/ashwani45/) · [HackerRank](https://www.hackerrank.com/profile/Ashwani66)
 
 ![](https://komarev.com/ghpvc/?username=ashwani65)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=ashwani65)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-## 📫 Let's Connect
-- **LinkedIn:** [Ashwani Singh](https://www.linkedin.com/in/ashwani-singh-5b1868165/)
-- **LeetCode:** [ashwani45](https://leetcode.com/u/ashwani45/)
-- **HackerRank:** [Ashwani66](https://www.hackerrank.com/profile/Ashwani66)
-
----
-*Always learning, always building, always growing.* 🚀
