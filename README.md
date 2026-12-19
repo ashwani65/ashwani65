@@ -30,6 +30,6 @@ M.Tech in Artificial Intelligence, IIT Jodhpur (2026), with a thesis on LLM serv
 
 ## Reach me
 
-ashwani.11803318@gmail.com · [LinkedIn](https://www.linkedin.com/in/ashwani-singh-5b1868165/) · [LeetCode](https://leetcode.com/u/ashwani45/) · [HackerRank](https://www.hackerrank.com/profile/Ashwani66)
+ashwani.11803318@gmail.com · [LinkedIn](https://www.linkedin.com/in/ashwani-singh-5b1868165/) · [LeetCode](https://leetcode.com/u/ashwani45/)
 
 ![](https://komarev.com/ghpvc/?username=ashwani65)
